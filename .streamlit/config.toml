@@ -1,0 +1,12 @@
+# Streamlit configuration (used locally and on Streamlit Community Cloud).
+# No "base" theme is set, so the app follows the viewer's system light/dark
+# preference, and users can switch it in the app menu (⋮ > Settings > Theme).
+
+[theme]
+primaryColor = "#257de0"
+
+[server]
+maxUploadSize = 50   # MB per uploaded file
+
+[browser]
+gatherUsageStats = false

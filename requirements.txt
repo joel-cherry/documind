@@ -1,0 +1,13 @@
+# Exact versions that DocuMind was tested with (Python 3.13, Windows, Dec 2026).
+streamlit==1.68.0
+google-genai==3.7.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+pymupdf==2.2
+python-dotenv==1.2.4
+pandas==3.1.2
+altair==6.3.0
+numpy==2.5.5
+
+# Testing
+pytest==9.2.0

@@ -1,0 +1,448 @@
+{
+  "mode": "retrieval",
+  "timestamp_utc": "2026-12-07T07:15:44+00:00",
+  "config": {
+    "benchmark_document": "greenleaf_handbook.pdf",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": null,
+    "chunk_size": 800,
+    "overlap": 150,
+    "k": 4,
+    "chunks_indexed": 8
+  },
+  "summary": {
+    "questions": 25,
+    "errors": 0,
+    "recall_at_k": 0.9545454545454546,
+    "avg_retrieval_s": 0.012529168026521802,
+    "faithfulness": null,
+    "answer_relevance": null,
+    "answer_similarity": null,
+    "avg_latency_s": null,
+    "p95_latency_s": null,
+    "answer_rate": null,
+    "refusal_accuracy": null
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "question": "In which year was the GreenLeaf cooperative founded?",
+      "answerable": true,
+      "relevant_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        8,
+        1,
+        2,
+        4
+      ],
+      "top_score": 0.6916,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.014502900070510805
+    },
+    {
+      "id": "q02",
+      "question": "How many founding members started the cooperative?",
+      "answerable": true,
+      "relevant_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        8,
+        1,
+        2,
+        7
+      ],
+      "top_score": 0.4501,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012774499948136508
+    },
+    {
+      "id": "q03",
+      "question": "How many active members does GreenLeaf have today?",
+      "answerable": true,
+      "relevant_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        8,
+        2,
+        1,
+        4
+      ],
+      "top_score": 0.5325,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012171100010164082
+    },
+    {
+      "id": "q04",
+      "question": "What are the names of the three growing sites?",
+      "answerable": true,
+      "relevant_pages": [
+        1
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "top_score": 0.2837,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.010977300000377
+    },
+    {
+      "id": "q05",
+      "question": "How much does a standard membership cost per year?",
+      "answerable": true,
+      "relevant_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        8,
+        1,
+        5
+      ],
+      "top_score": 0.5159,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012371800024993718
+    },
+    {
+      "id": "q06",
+      "question": "What fee do students and seniors pay?",
+      "answerable": true,
+      "relevant_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        5,
+        8,
+        3
+      ],
+      "top_score": 0.3939,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.0119656000752002
+    },
+    {
+      "id": "q07",
+      "question": "How many people does a family membership cover?",
+      "answerable": true,
+      "relevant_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        8,
+        1,
+        3
+      ],
+      "top_score": 0.3785,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012344700051471591
+    },
+    {
+      "id": "q08",
+      "question": "What is the deadline for paying the annual fee and what happens if it is paid late?",
+      "answerable": true,
+      "relevant_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        8,
+        4,
+        5
+      ],
+      "top_score": 0.2694,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012803700054064393
+    },
+    {
+      "id": "q09",
+      "question": "How many volunteer hours must each member contribute?",
+      "answerable": true,
+      "relevant_pages": [
+        2
+      ],
+      "retrieved_pages": [
+        2,
+        8,
+        5,
+        7
+      ],
+      "top_score": 0.512,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.010407699970528483
+    },
+    {
+      "id": "q10",
+      "question": "What are the dimensions of a standard plot?",
+      "answerable": true,
+      "relevant_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        5,
+        4,
+        8
+      ],
+      "top_score": 0.362,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012055300059728324
+    },
+    {
+      "id": "q11",
+      "question": "What is the maximum number of plots one household can hold?",
+      "answerable": true,
+      "relevant_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        5,
+        2,
+        1
+      ],
+      "top_score": 0.5877,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012115700053982437
+    },
+    {
+      "id": "q12",
+      "question": "What happens if a plot is left uncultivated?",
+      "answerable": true,
+      "relevant_pages": [
+        3
+      ],
+      "retrieved_pages": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "top_score": 0.3724,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.011841900064609945
+    },
+    {
+      "id": "q13",
+      "question": "What are the opening hours of the Elm Street Garden in winter?",
+      "answerable": true,
+      "relevant_pages": [
+        4
+      ],
+      "retrieved_pages": [
+        4,
+        1,
+        3,
+        7
+      ],
+      "top_score": 0.5774,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.015028199995867908
+    },
+    {
+      "id": "q14",
+      "question": "How do members get access to the Harbor Rooftop Farm?",
+      "answerable": true,
+      "relevant_pages": [
+        4
+      ],
+      "retrieved_pages": [
+        4,
+        1,
+        8,
+        2
+      ],
+      "top_score": 0.5085,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.013276200043037534
+    },
+    {
+      "id": "q15",
+      "question": "Is the Westfield Greenhouse open on Sundays?",
+      "answerable": true,
+      "relevant_pages": [
+        4
+      ],
+      "retrieved_pages": [
+        4,
+        1,
+        6,
+        3
+      ],
+      "top_score": 0.6701,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.013430600054562092
+    },
+    {
+      "id": "q16",
+      "question": "For how long can tools be borrowed from the tool library?",
+      "answerable": true,
+      "relevant_pages": [
+        4
+      ],
+      "retrieved_pages": [
+        2,
+        7,
+        3,
+        8
+      ],
+      "top_score": 0.1908,
+      "recall_at_k": 0.0,
+      "retrieval_s": 0.017199399997480214
+    },
+    {
+      "id": "q17",
+      "question": "What is the combined capacity of the rainwater tanks?",
+      "answerable": true,
+      "relevant_pages": [
+        5
+      ],
+      "retrieved_pages": [
+        5,
+        2,
+        3,
+        4
+      ],
+      "top_score": 0.4095,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.014129300019703805
+    },
+    {
+      "id": "q18",
+      "question": "Which items must never be put in the compost bins?",
+      "answerable": true,
+      "relevant_pages": [
+        5
+      ],
+      "retrieved_pages": [
+        5,
+        3,
+        7,
+        1
+      ],
+      "top_score": 0.4714,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012700699968263507
+    },
+    {
+      "id": "q19",
+      "question": "Which pest control products are approved?",
+      "answerable": true,
+      "relevant_pages": [
+        6
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        5
+      ],
+      "top_score": 0.5619,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.01174320001155138
+    },
+    {
+      "id": "q20",
+      "question": "Who should serious pest problems be reported to?",
+      "answerable": true,
+      "relevant_pages": [
+        6
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        3,
+        1
+      ],
+      "top_score": 0.4975,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.011228500050492585
+    },
+    {
+      "id": "q21",
+      "question": "Within how many days must new members attend the safety induction, and when must an accident be reported?",
+      "answerable": true,
+      "relevant_pages": [
+        7
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        3,
+        2
+      ],
+      "top_score": 0.5322,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.01124400005210191
+    },
+    {
+      "id": "q22",
+      "question": "When is the harvest festival held, and which organic products can members use against aphids or other pests?",
+      "answerable": true,
+      "relevant_pages": [
+        6,
+        8
+      ],
+      "retrieved_pages": [
+        6,
+        8,
+        1,
+        7
+      ],
+      "top_score": 0.6171,
+      "recall_at_k": 1.0,
+      "retrieval_s": 0.012640499975532293
+    },
+    {
+      "id": "q23",
+      "question": "What was the cooperative's total annual revenue last year?",
+      "answerable": false,
+      "relevant_pages": [],
+      "retrieved_pages": [
+        1,
+        8,
+        2,
+        5
+      ],
+      "top_score": 0.4173,
+      "recall_at_k": null,
+      "retrieval_s": 0.01309600006788969
+    },
+    {
+      "id": "q24",
+      "question": "Who is the current chair of the board?",
+      "answerable": false,
+      "relevant_pages": [],
+      "retrieved_pages": [
+        8,
+        7,
+        2,
+        1
+      ],
+      "top_score": 0.1206,
+      "recall_at_k": null,
+      "retrieval_s": 0.011161600006744266
+    },
+    {
+      "id": "q25",
+      "question": "Does GreenLeaf offer beekeeping courses?",
+      "answerable": false,
+      "relevant_pages": [],
+      "retrieved_pages": [
+        1,
+        8,
+        6,
+        2
+      ],
+      "top_score": 0.5135,
+      "recall_at_k": null,
+      "retrieval_s": 0.01001880003605038
+    }
+  ]
+}
